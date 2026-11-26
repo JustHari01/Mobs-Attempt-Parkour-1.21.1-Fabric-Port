@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "mobs_attempt_parkour",
+  "version": "${version}",
+  "name": "Mobs Attempt Parkour (UNOFFICIAL)",
+  "description": "Adds parkour jumping to selected vanilla mobs. This unofficial 1.21.1 Fabric port is based on Barribob's CC0 project. AI assistance was used in preparing this port.",
+  "authors": [
+    "Barribob",
+    "JustHari01"
+  ],
+  "contact": {
+    "homepage": "https://github.com/JustHari01/Mobs-Attempt-Parkour-1.21.1-Fabric-Port",
+    "sources": "https://github.com/JustHari01/Mobs-Attempt-Parkour-1.21.1-Fabric-Port",
+    "issues": "https://github.com/JustHari01/Mobs-Attempt-Parkour-1.21.1-Fabric-Port/issues"
+  },
+  "license": "CC0-1.0",
+  "icon": "assets/parkour/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.barribob.parkour.MainKt::init"
+    ]
+  },
+  "mixins": [
+    "parkour.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "fabric-language-kotlin": ">=1.13.0",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  }
+}
